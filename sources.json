@@ -17,15 +17,5 @@
     "repository": "pearl-eye/Mortal-MJ-CN",
     "upstreamManifestUrl": "https://raw.githubusercontent.com/ChanceRain0108/DalamudPlugins/main/pluginmaster.json",
     "manifestUrl": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/latest/download/repo.json"
-  },
-  {
-    "name": "Gathering Animation",
-    "repository": "pearl-eye/Gathering-Animation",
-    "manifestUrl": "https://github.com/pearl-eye/Gathering-Animation/releases/latest/download/repo.json"
-  },
-  {
-    "name": "Gold Saucer Games",
-    "repository": "pearl-eye/Gold-Saucer-Games",
-    "manifestUrl": "https://github.com/pearl-eye/Gold-Saucer-Games/releases/latest/download/repo.json"
   }
 ]
