@@ -40,7 +40,7 @@
     "Author": "ChanceRain, NiGuangOwO, QianChangUwU；国服修复维护：pearl-eye",
     "Name": "Mortal MJ CN",
     "InternalName": "MortalMJPlugin",
-    "AssemblyVersion": "1.0.0.29",
+    "AssemblyVersion": "1.0.0.48",
     "Punchline": "Mortal AI 多玛方城战辅助，支持国服 Emj/EmjL 界面。",
     "Description": "Mortal MJ 国服修复版，保留本地 Emj/EmjL 适配、原生牌局读取和 Mortal AI 建议。AI 环境通过插件环境引导单独下载。原有联机与白名单功能保持原授权机制；插件进入角色后会向原服务发送角色名、原始服务器名与 ContentID。",
     "ApplicableVersion": "any",
@@ -56,20 +56,20 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/pearl-eye/Mortal-MJ-CN/cn-v1.0.0.29/icon.png",
+    "IconUrl": "https://raw.githubusercontent.com/pearl-eye/Mortal-MJ-CN/cn-v1.0.0.48/icon.png",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.29/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.29/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.29/latest.zip",
+    "DownloadLinkInstall": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48/latest.zip",
     "DownloadCount": 6,
-    "LastUpdate": 1794813373
+    "LastUpdate": 1797388350
   },
   {
     "Author": "pearleye",
     "Name": "StockMate",
     "InternalName": "StockMate",
-    "AssemblyVersion": "0.1.0.0",
-    "Description": "面向国服的制作材料库存评估与清理辅助插件：检索玩家背包、陆行鸟包、高级陆行鸟包与雇员仓库中的制作材料，结合十类获取来源与半成品子配方递归分析给出保留建议，支持材料反查用途与版本等级筛选、个人白名单与人工覆盖、跨雇员分散堆叠体检、传唤铃全量自动扫描以及带五重保护的批量卖店与丢弃。",
+    "AssemblyVersion": "0.2.0.0",
+    "Description": "面向国服的制作材料库存评估与清理辅助插件：检索玩家背包、陆行鸟包、高级陆行鸟包与雇员仓库中的制作材料，结合十类获取来源与半成品子配方递归分析给出保留建议，支持材料反查用途与版本等级筛选、个人白名单与人工覆盖、跨雇员分散堆叠体检与半自动合并、传唤铃全量自动扫描以及带五重保护的批量卖店与丢弃。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/pearl-eye/StockMate",
     "Tags": [
@@ -87,10 +87,10 @@
     "IconUrl": "https://raw.githubusercontent.com/pearl-eye/StockMate/main/images/icon.png",
     "Punchline": "评估背包、雇员仓库与陆行鸟包里的材料是否值得继续存储。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.1.0.0/latest.zip",
-    "DownloadCount": 0,
-    "LastUpdate": 1797385265
+    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.2.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.2.0.0/latest.zip",
+    "DownloadCount": 3,
+    "LastUpdate": 1797388333
   }
 ]
