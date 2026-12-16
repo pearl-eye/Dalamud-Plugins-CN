@@ -17,5 +17,10 @@
     "repository": "pearl-eye/Mortal-MJ-CN",
     "upstreamManifestUrl": "https://raw.githubusercontent.com/ChanceRain0108/DalamudPlugins/main/pluginmaster.json",
     "manifestUrl": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/latest/download/repo.json"
+  },
+  {
+    "name": "StockMate",
+    "repository": "pearl-eye/StockMate",
+    "manifestUrl": "https://github.com/pearl-eye/StockMate/releases/latest/download/repo.json"
   }
 ]

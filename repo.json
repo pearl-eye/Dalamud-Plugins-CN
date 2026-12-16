@@ -63,5 +63,34 @@
     "DownloadLinkTesting": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.29/latest.zip",
     "DownloadCount": 6,
     "LastUpdate": 1794813373
+  },
+  {
+    "Author": "pearleye",
+    "Name": "StockMate",
+    "InternalName": "StockMate",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "面向国服的制作材料库存评估与清理辅助插件：检索玩家背包、陆行鸟包、高级陆行鸟包与雇员仓库中的制作材料，结合十类获取来源与半成品子配方递归分析给出保留建议，支持材料反查用途与版本等级筛选、个人白名单与人工覆盖、跨雇员分散堆叠体检、传唤铃全量自动扫描以及带五重保护的批量卖店与丢弃。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/pearl-eye/StockMate",
+    "Tags": [
+      "库存",
+      "材料",
+      "背包",
+      "雇员",
+      "存储"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/pearl-eye/StockMate/main/images/icon.png",
+    "Punchline": "评估背包、雇员仓库与陆行鸟包里的材料是否值得继续存储。",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.1.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1797385265
   }
 ]
