@@ -240,7 +240,16 @@ def upstream_versions(source, fetch, cache):
     return versions
 
 
-def collect_index(sources, fetch=download_json):
+def emit_warning(message):
+    print(f"::warning::{message}")
+
+
+def version_key(version):
+    parts = tuple(int(part) for part in version.split("."))
+    return parts + (0,) * (4 - len(parts))
+
+
+def collect_index(sources, fetch=download_json, warn=emit_warning):
     if not isinstance(sources, list):
         raise ValueError("sources.json must contain an array")
     collected = {}
@@ -276,9 +285,21 @@ def collect_index(sources, fetch=download_json):
                 if not isinstance(upstream_version, str) or not re.fullmatch(r"\d+(?:\.\d+){1,3}", upstream_version):
                     raise ValueError(f"{internal}: invalid upstream AssemblyVersion")
                 if version != upstream_version:
-                    raise ValueError(
-                        f"{internal}: AssemblyVersion {version} differs from upstream {upstream_version}; "
-                        "versions must match exactly"
+                    fork_key = version_key(version)
+                    upstream_key = version_key(upstream_version)
+                    if fork_key > upstream_key:
+                        raise ValueError(
+                            f"{internal}: AssemblyVersion {version} exceeds upstream {upstream_version}; "
+                            "fork versions must not exceed upstream"
+                        )
+                    if fork_key == upstream_key:
+                        raise ValueError(
+                            f"{internal}: AssemblyVersion {version} differs in format from upstream {upstream_version}; "
+                            "matching releases must use the exact upstream version string"
+                        )
+                    warn(
+                        f"{internal}: AssemblyVersion {version} lags behind upstream {upstream_version}; "
+                        "keeping current fork release until updated"
                     )
             api = item.get("DalamudApiLevel")
             if not isinstance(api, int) or isinstance(api, bool) or api < 1:
@@ -296,9 +317,9 @@ def collect_index(sources, fetch=download_json):
     return [collected[key] for key in sorted(collected)]
 
 
-def update(sources_path, output_path, fetch=download_json, check=False):
+def update(sources_path, output_path, fetch=download_json, check=False, warn=emit_warning):
     sources = json.loads(Path(sources_path).read_text(encoding="utf-8-sig"))
-    index = collect_index(sources, fetch)
+    index = collect_index(sources, fetch, warn=warn)
     rendered = json.dumps(index, ensure_ascii=False, indent=2) + "\n"
     output = Path(output_path)
     current = output.read_text(encoding="utf-8") if output.exists() else None

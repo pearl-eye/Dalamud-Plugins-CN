@@ -303,14 +303,59 @@ class UpstreamVersionTests(unittest.TestCase):
         self.assertEqual([item["AssemblyVersion"] for item in items], ["1.2.3", "2.0.0.29"])
         self.assertEqual(calls.count(self.upstream_url), 1)
 
-    def test_any_different_version_preserves_index_without_normalizing(self):
+    def test_lagging_version_warns_and_allows_index_update(self):
+        registries = [self.registry("First"), source("Second")]
+        first = plugin("First", "First")
+        first["AssemblyVersion"] = "1.0.0.29"
+        second = plugin("Second", "Second")
+        feeds = {
+            registries[0]["manifestUrl"]: [first],
+            registries[1]["manifestUrl"]: [second],
+            self.upstream_url: {"InternalName": "First", "AssemblyVersion": "1.0.0.48"},
+            release_url("pearl-eye/First"): [release([asset(count=6)])],
+            release_url("pearl-eye/Second"): [release([asset(count=12)])],
+        }
+        warnings = []
+        items = collect_index(registries, feeds.__getitem__, warn=warnings.append)
+        self.assertEqual([item["AssemblyVersion"] for item in items], ["1.0.0.29", "1.2.3"])
+        self.assertEqual([item["DownloadCount"] for item in items], [6, 12])
+        self.assertEqual(len(warnings), 1)
+        self.assertIn("First: AssemblyVersion 1.0.0.29 lags behind upstream 1.0.0.48", warnings[0])
+
+    def test_default_warning_outputs_github_actions_annotation(self):
+        registry = self.registry()
+        manifest = plugin("First", "First")
+        manifest["AssemblyVersion"] = "1.2.2"
+        feeds = {
+            registry["manifestUrl"]: [manifest],
+            self.upstream_url: {"InternalName": "First", "AssemblyVersion": "1.2.3"},
+            release_url("pearl-eye/First"): [release([asset(count=3)])],
+        }
+        with patch("builtins.print") as mock_print:
+            items = collect_index([registry], feeds.__getitem__)
+        self.assertEqual(items[0]["AssemblyVersion"], "1.2.2")
+        mock_print.assert_called_once()
+        self.assertTrue(mock_print.call_args.args[0].startswith("::warning::"))
+        self.assertIn("1.2.2 lags behind upstream 1.2.3", mock_print.call_args.args[0])
+
+    def test_higher_version_preserves_index(self):
         upstream = {"InternalName": "First", "AssemblyVersion": "1.2.3"}
-        for version in ("1.2.2", "1.2.3.1", "1.2.3.0"):
+        for version in ("1.2.3.1", "1.2.4", "2.0.0", "1.2.10"):
             with self.subTest(version=version):
                 manifest = plugin("First", "First")
                 manifest["AssemblyVersion"] = version
                 self.assert_rejected_without_replacing_index(
-                    upstream, manifest, message="versions must match exactly"
+                    upstream, manifest, message="must not exceed upstream"
+                )
+
+    def test_equivalent_version_with_different_format_preserves_index(self):
+        upstream = {"InternalName": "First", "AssemblyVersion": "1.2.3"}
+        for version in ("1.2.3.0", "1.02.3"):
+            with self.subTest(version=version):
+                manifest = plugin("First", "First")
+                manifest["AssemblyVersion"] = version
+                self.assert_rejected_without_replacing_index(
+                    upstream, manifest, message="differs in format from upstream"
                 )
 
     def test_missing_plugin_in_upstream_preserves_index(self):
