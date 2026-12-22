@@ -68,8 +68,8 @@
     "Author": "pearleye",
     "Name": "StockMate",
     "InternalName": "StockMate",
-    "AssemblyVersion": "0.2.0.0",
-    "Description": "面向国服的制作材料库存评估与清理辅助插件：检索玩家背包、陆行鸟包、高级陆行鸟包与雇员仓库中的制作材料，结合十类获取来源与半成品子配方递归分析给出保留建议，支持材料反查用途与版本等级筛选、个人白名单与人工覆盖、跨雇员分散堆叠体检与半自动合并、传唤铃全量自动扫描以及带五重保护的批量卖店与丢弃。",
+    "AssemblyVersion": "0.3.0.1",
+    "Description": "面向国服的制作材料库存评估与清理辅助插件：检索玩家背包、陆行鸟包、高级陆行鸟包与雇员仓库中的制作材料，结合十类获取来源与半成品子配方递归分析给出保留建议，支持材料反查用途与版本等级筛选、版本装备爆发药预设与全物品白名单、规则块驱动的雇员智能分仓整理、跨雇员分散堆叠体检与半自动合并、传唤铃全量自动扫描、带五重保护的批量卖店与丢弃，以及成就收藏柜奖励查漏（待领取 / 待入柜 / 失物管理人回购指引）。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/pearl-eye/StockMate",
     "Tags": [
@@ -77,7 +77,9 @@
       "材料",
       "背包",
       "雇员",
-      "存储"
+      "存储",
+      "成就",
+      "收藏柜"
     ],
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
@@ -87,11 +89,11 @@
     "IconUrl": "https://raw.githubusercontent.com/pearl-eye/StockMate/main/images/icon.png",
     "Punchline": "评估背包、雇员仓库与陆行鸟包里的材料是否值得继续存储。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.2.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.2.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.2.0.0/latest.zip",
-    "DownloadCount": 5,
-    "LastUpdate": 1797388333
+    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.3.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.3.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.3.0.1/latest.zip",
+    "DownloadCount": 7,
+    "LastUpdate": 1797935880
   },
   {
     "Author": "The Combat Reborn Team；国服修复维护：pearleye",
