@@ -22,5 +22,11 @@
     "name": "StockMate",
     "repository": "pearl-eye/StockMate",
     "manifestUrl": "https://github.com/pearl-eye/StockMate/releases/latest/download/repo.json"
+  },
+  {
+    "name": "ZodiacBuddy Reborn CN",
+    "repository": "pearl-eye/ZodiacBuddyReborn",
+    "upstreamManifestUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
+    "manifestUrl": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/latest/download/repo.json"
   }
 ]

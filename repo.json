@@ -92,5 +92,36 @@
     "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.2.0.0/latest.zip",
     "DownloadCount": 5,
     "LastUpdate": 1797388333
+  },
+  {
+    "Author": "The Combat Reborn Team；国服修复维护：pearleye",
+    "Name": "ZodiacBuddy Reborn CN",
+    "InternalName": "ZodiacBuddyReborn",
+    "AssemblyVersion": "7.5.6.1",
+    "Description": "辅助制作黄道武器，支持从黄道文书跳转到任务地点或打开副本。国服版修复了理符任务菜单、任务对象及危命任务目标识别。界面仍以英文为主。\n\n沿用上游光加成服务，报告加成时会发送角色 ContentID、数据中心、服务器、副本区域编号和检测时间。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/pearl-eye/ZodiacBuddyReborn",
+    "Tags": [
+      "Automatic",
+      "Relics",
+      "黄道武器",
+      "国服"
+    ],
+    "CategoryTags": [
+      "Utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/ZBR_Icon.png",
+    "Punchline": "黄道武器制作辅助，适配国服黄道文书的理符任务与危命任务。",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r1/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1797937250
   }
 ]
