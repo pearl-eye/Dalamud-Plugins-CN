@@ -32,7 +32,7 @@
     "DownloadLinkUpdate": "https://github.com/pearl-eye/InventoryTools/releases/download/cn-v1.15.1.1-r2/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/InventoryTools/releases/download/cn-v1.15.1.1-r2/latest.zip",
     "LastUpdate": 1797938092,
-    "DownloadCount": 26,
+    "DownloadCount": 27,
     "IsHide": false,
     "IsTestingExclusive": false
   },
@@ -120,10 +120,10 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/ZBR_Icon.png",
     "Punchline": "黄道武器制作辅助，适配国服黄道文书的理符任务与危命任务。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r3/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r3/latest.zip",
-    "DownloadCount": 2,
-    "LastUpdate": 1797940275
+    "DownloadLinkInstall": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r4/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r4/latest.zip",
+    "DownloadCount": 6,
+    "LastUpdate": 1797951887
   }
 ]
