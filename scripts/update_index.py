@@ -263,12 +263,20 @@ def collect_index(sources, fetch=download_json, warn=emit_warning):
         entries = fetch(url)
         if not isinstance(entries, list):
             raise ValueError(f"{source['name']}: manifest must be a JSON array")
+        display_text = source.get("displayText", {})
+        if (not isinstance(display_text, dict)
+                or set(display_text) - {"Description", "Punchline"}
+                or any(not isinstance(v, str) or not v.strip() for v in display_text.values())):
+            raise ValueError(f"{source['name']}: displayText accepts only nonempty Description or Punchline strings")
+        if display_text and len(entries) != 1:
+            raise ValueError(f"{source['name']}: displayText requires a single-plugin manifest")
         versions = upstream_versions(source, fetch, upstream_cache)
         overrides = download_overrides(source, entries)
         for entry in entries:
             if not isinstance(entry, dict):
                 raise ValueError(f"{source['name']}: plugin manifest must be an object")
             item = {key: value for key, value in entry.items() if key not in LOCAL_FIELDS}
+            item.update(display_text)
             internal = item.get("InternalName")
             if not isinstance(internal, str) or not internal.strip() or any(c in internal for c in "/\\\r\n"):
                 raise ValueError(f"{source['name']}: invalid InternalName")

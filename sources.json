@@ -10,23 +10,36 @@
         "latest.zip"
       ],
       "previousDownloads": 12
+    },
+    "displayText": {
+      "Description": "Allagan Tools 国服汉化版。\n\n支持角色、雇员和部队物品追踪，物品筛选与整理、制作清单、市场价格、背包高亮，以及物品、怪物、副本、飞空艇和潜水艇图鉴。\n\n本分支由 pearleye 维护。"
     }
   },
   {
     "name": "Mortal MJ CN",
     "repository": "pearl-eye/Mortal-MJ-CN",
     "upstreamManifestUrl": "https://raw.githubusercontent.com/ChanceRain0108/DalamudPlugins/main/pluginmaster.json",
-    "manifestUrl": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/latest/download/repo.json"
+    "manifestUrl": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/latest/download/repo.json",
+    "displayText": {
+      "Punchline": "Mortal AI 多玛方城战辅助，支持国服。",
+      "Description": "Mortal MJ 国服修复版。"
+    }
   },
   {
     "name": "StockMate",
     "repository": "pearl-eye/StockMate",
-    "manifestUrl": "https://github.com/pearl-eye/StockMate/releases/latest/download/repo.json"
+    "manifestUrl": "https://github.com/pearl-eye/StockMate/releases/latest/download/repo.json",
+    "displayText": {
+      "Description": "面向国服的制作材料库存评估与清理辅助插件。"
+    }
   },
   {
     "name": "ZodiacBuddy Reborn CN",
     "repository": "pearl-eye/ZodiacBuddyReborn",
     "upstreamManifestUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
-    "manifestUrl": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/latest/download/repo.json"
+    "manifestUrl": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/latest/download/repo.json",
+    "displayText": {
+      "Description": "辅助制作黄道武器，支持从黄道文书跳转到任务地点或打开副本。"
+    }
   }
 ]

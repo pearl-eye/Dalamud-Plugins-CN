@@ -3,7 +3,7 @@
     "Author": "Critical_Impact；汉化维护：pearl-eye",
     "Name": "Allagan Tools CN",
     "Punchline": "跨角色与雇员查找物品、整理背包、规划制作，并查询物品来源与用途。",
-    "Description": "Allagan Tools 国服源码汉化版。\n\n支持角色、雇员和部队物品追踪，物品筛选与整理、制作清单、市场价格、背包高亮，以及物品、怪物、副本、飞空艇和潜水艇图鉴。\n\n本分支由 pearl-eye 维护中文界面，基于国服兼容源码构建。",
+    "Description": "Allagan Tools 国服汉化版。\n\n支持角色、雇员和部队物品追踪，物品筛选与整理、制作清单、市场价格、背包高亮，以及物品、怪物、副本、飞空艇和潜水艇图鉴。\n\n本分支由 pearleye 维护。",
     "Tags": [
       "背包",
       "整理",
@@ -41,8 +41,8 @@
     "Name": "Mortal MJ CN",
     "InternalName": "MortalMJPlugin",
     "AssemblyVersion": "1.0.0.48",
-    "Punchline": "Mortal AI 多玛方城战辅助，支持国服 Emj/EmjL 界面。",
-    "Description": "Mortal MJ 国服修复版，保留本地 Emj/EmjL 适配、原生牌局读取和 Mortal AI 建议。AI 环境通过插件环境引导单独下载。原有联机与白名单功能保持原授权机制；插件进入角色后会向原服务发送角色名、原始服务器名与 ContentID。",
+    "Punchline": "Mortal AI 多玛方城战辅助，支持国服。",
+    "Description": "Mortal MJ 国服修复版。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/pearl-eye/Mortal-MJ-CN",
     "Tags": [
@@ -69,7 +69,7 @@
     "Name": "StockMate",
     "InternalName": "StockMate",
     "AssemblyVersion": "0.3.0.1",
-    "Description": "面向国服的制作材料库存评估与清理辅助插件：检索玩家背包、陆行鸟包、高级陆行鸟包与雇员仓库中的制作材料，结合十类获取来源与半成品子配方递归分析给出保留建议，支持材料反查用途与版本等级筛选、版本装备爆发药预设与全物品白名单、规则块驱动的雇员智能分仓整理、跨雇员分散堆叠体检与半自动合并、传唤铃全量自动扫描、带五重保护的批量卖店与丢弃，以及成就收藏柜奖励查漏（待领取 / 待入柜 / 失物管理人回购指引）。",
+    "Description": "面向国服的制作材料库存评估与清理辅助插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/pearl-eye/StockMate",
     "Tags": [
@@ -100,7 +100,7 @@
     "Name": "ZodiacBuddy Reborn CN",
     "InternalName": "ZodiacBuddyReborn",
     "AssemblyVersion": "7.5.6.1",
-    "Description": "辅助制作黄道武器，支持从黄道文书跳转到任务地点或打开副本。国服版修复了理符任务菜单、任务对象及危命任务目标识别。界面仍以英文为主。\n\n沿用上游光加成服务，报告加成时会发送角色 ContentID、数据中心、服务器、副本区域编号和检测时间。",
+    "Description": "辅助制作黄道武器，支持从黄道文书跳转到任务地点或打开副本。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/pearl-eye/ZodiacBuddyReborn",
     "Tags": [
