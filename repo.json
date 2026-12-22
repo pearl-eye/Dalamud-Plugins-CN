@@ -1,6 +1,6 @@
 [
   {
-    "Author": "Critical_Impact；汉化维护：pearl-eye",
+    "Author": "Critical_Impact；汉化维护：pearleye",
     "Name": "Allagan Tools CN",
     "Punchline": "跨角色与雇员查找物品、整理背包、规划制作，并查询物品来源与用途。",
     "Description": "Allagan Tools 国服汉化版。\n\n支持角色、雇员和部队物品追踪，物品筛选与整理、制作清单、市场价格、背包高亮，以及物品、怪物、副本、飞空艇和潜水艇图鉴。\n\n本分支由 pearleye 维护。",
@@ -28,10 +28,10 @@
     "IconUrl": "https://raw.githubusercontent.com/pearl-eye/InventoryTools/zh-CN/InventoryTools/Images/icon.png",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/pearl-eye/InventoryTools",
-    "DownloadLinkInstall": "https://github.com/pearl-eye/InventoryTools/releases/download/cn-v1.15.1.1-localization/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/InventoryTools/releases/download/cn-v1.15.1.1-localization/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/InventoryTools/releases/download/cn-v1.15.1.1-localization/latest.zip",
-    "LastUpdate": 1794826099,
+    "DownloadLinkInstall": "https://github.com/pearl-eye/InventoryTools/releases/download/cn-v1.15.1.1-r2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/InventoryTools/releases/download/cn-v1.15.1.1-r2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/InventoryTools/releases/download/cn-v1.15.1.1-r2/latest.zip",
+    "LastUpdate": 1797938092,
     "DownloadCount": 25,
     "IsHide": false,
     "IsTestingExclusive": false
@@ -56,13 +56,13 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/pearl-eye/Mortal-MJ-CN/cn-v1.0.0.48-r1/icon.png",
+    "IconUrl": "https://raw.githubusercontent.com/pearl-eye/Mortal-MJ-CN/cn-v1.0.0.48-r2/icon.png",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48-r1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48-r1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48-r1/latest.zip",
+    "DownloadLinkInstall": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48-r2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48-r2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.48-r2/latest.zip",
     "DownloadCount": 8,
-    "LastUpdate": 1797392144
+    "LastUpdate": 1797938189
   },
   {
     "Author": "pearleye",
@@ -89,11 +89,11 @@
     "IconUrl": "https://raw.githubusercontent.com/pearl-eye/StockMate/main/images/icon.png",
     "Punchline": "评估背包、雇员仓库与陆行鸟包里的材料是否值得继续存储。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.3.0.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.3.0.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.3.0.1/latest.zip",
+    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.3.0.1-r1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.3.0.1-r1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.3.0.1-r1/latest.zip",
     "DownloadCount": 7,
-    "LastUpdate": 1797935880
+    "LastUpdate": 1797938212
   },
   {
     "Author": "The Combat Reborn Team；国服修复维护：pearleye",
@@ -120,10 +120,10 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/ZBR_Icon.png",
     "Punchline": "黄道武器制作辅助，适配国服黄道文书的理符任务与危命任务。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r1/latest.zip",
-    "DownloadCount": 0,
-    "LastUpdate": 1797937250
+    "DownloadLinkInstall": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.1-r2/latest.zip",
+    "DownloadCount": 1,
+    "LastUpdate": 1797938089
   }
 ]

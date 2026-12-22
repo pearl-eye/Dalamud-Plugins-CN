@@ -35,29 +35,22 @@ def release_url(repository, page=1):
 
 
 class IndexTests(unittest.TestCase):
-    def test_display_text_overrides_only_selected_release_fields(self):
+    def test_sync_picks_up_revised_release_text_at_the_same_version(self):
         registry = source("First")
-        registry["displayText"] = {"Description": "国服说明"}
-        manifest = dict(plugin("First", "First"), Description="Original", Punchline="Short")
+        manifest = dict(plugin("First", "First"), Description="旧说明", Punchline="旧简介")
         feeds = {registry["manifestUrl"]: [manifest],
                  release_url("pearl-eye/First"): [release([asset(count=7)])]}
-        result, = collect_index([registry], feeds.__getitem__)
-        self.assertEqual(result["Description"], "国服说明")
-        self.assertEqual(result["Punchline"], "Short")
-        self.assertEqual(result["DownloadCount"], 7)
-        self.assertEqual(manifest["Description"], "Original")
-        registry["displayText"]["Punchline"] = "国服简介"
-        self.assertEqual(collect_index([registry], feeds.__getitem__)[0]["Punchline"], "国服简介")
-
-    def test_invalid_or_ambiguous_display_text_is_rejected(self):
-        registry = source("First")
-        entries = [plugin("First", "First")]
-        for text in ({"AssemblyVersion": "2.0"}, {"Description": " "}, {"Punchline": 1}, None):
-            with self.subTest(text=text), self.assertRaisesRegex(ValueError, "displayText"):
-                collect_index([dict(registry, displayText=text)], lambda url: entries)
-        entries.append(plugin("Second", "Second"))
-        with self.assertRaisesRegex(ValueError, "single-plugin"):
-            collect_index([dict(registry, displayText={"Description": "Shared"})], lambda url: entries)
+        with tempfile.TemporaryDirectory() as folder:
+            sources = Path(folder) / "sources.json"
+            output = Path(folder) / "repo.json"
+            sources.write_text(json.dumps([registry]), encoding="utf-8")
+            update(sources, output, feeds.__getitem__)
+            manifest.update(Description="新说明", Punchline="新简介")
+            update(sources, output, feeds.__getitem__)
+            entry, = json.loads(output.read_text(encoding="utf-8"))
+            self.assertEqual(entry["Description"], "新说明")
+            self.assertEqual(entry["Punchline"], "新简介")
+            self.assertEqual(entry["DownloadCount"], 7)
 
     def test_multiple_plugins_keep_independent_package_locations(self):
         sources = [source("First"), source("Second")]
