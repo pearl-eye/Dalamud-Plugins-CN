@@ -355,15 +355,22 @@ class UpstreamVersionTests(unittest.TestCase):
         self.assertTrue(mock_print.call_args.args[0].startswith("::warning::"))
         self.assertIn("1.2.2 lags behind upstream 1.2.3", mock_print.call_args.args[0])
 
-    def test_higher_version_preserves_index(self):
-        upstream = {"InternalName": "First", "AssemblyVersion": "1.2.3"}
-        for version in ("1.2.3.1", "1.2.4", "2.0.0", "1.2.10"):
+    def test_higher_version_warns_and_keeps_the_fork_release(self):
+        registry = self.registry()
+        for version in ("7.5.6.2", "7.5.10.0", "7.6.0.0", "8.0.0.0"):
             with self.subTest(version=version):
                 manifest = plugin("First", "First")
                 manifest["AssemblyVersion"] = version
-                self.assert_rejected_without_replacing_index(
-                    upstream, manifest, message="must not exceed upstream"
-                )
+                feeds = {
+                    registry["manifestUrl"]: [manifest],
+                    self.upstream_url: {"InternalName": "First", "AssemblyVersion": "7.5.6.1"},
+                    release_url("pearl-eye/First"): [release([asset(count=7)])],
+                }
+                warnings = []
+                item, = collect_index([registry], feeds.__getitem__, warn=warnings.append)
+                self.assertEqual(item["AssemblyVersion"], version)
+                self.assertEqual(item["DownloadCount"], 7)
+                self.assertEqual(warnings, [f"First: AssemblyVersion {version} is ahead of upstream 7.5.6.1"])
 
     def test_equivalent_version_with_different_format_preserves_index(self):
         upstream = {"InternalName": "First", "AssemblyVersion": "1.2.3"}

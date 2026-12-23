@@ -287,20 +287,13 @@ def collect_index(sources, fetch=download_json, warn=emit_warning):
                 if version != upstream_version:
                     fork_key = version_key(version)
                     upstream_key = version_key(upstream_version)
-                    if fork_key > upstream_key:
-                        raise ValueError(
-                            f"{internal}: AssemblyVersion {version} exceeds upstream {upstream_version}; "
-                            "fork versions must not exceed upstream"
-                        )
                     if fork_key == upstream_key:
                         raise ValueError(
                             f"{internal}: AssemblyVersion {version} differs in format from upstream {upstream_version}; "
                             "matching releases must use the exact upstream version string"
                         )
-                    warn(
-                        f"{internal}: AssemblyVersion {version} lags behind upstream {upstream_version}; "
-                        "keeping current fork release until updated"
-                    )
+                    relation = "is ahead of" if fork_key > upstream_key else "lags behind"
+                    warn(f"{internal}: AssemblyVersion {version} {relation} upstream {upstream_version}")
             api = item.get("DalamudApiLevel")
             if not isinstance(api, int) or isinstance(api, bool) or api < 1:
                 raise ValueError(f"{internal}: invalid DalamudApiLevel")
