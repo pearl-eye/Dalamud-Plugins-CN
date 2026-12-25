@@ -68,8 +68,8 @@
     "Author": "pearleye",
     "Name": "StockMate",
     "InternalName": "StockMate",
-    "AssemblyVersion": "0.4.0.0",
-    "Description": "面向国服的制作材料库存评估与清理辅助插件。",
+    "AssemblyVersion": "0.4.0.1",
+    "Description": "面向国服的库存整理辅助插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/pearl-eye/StockMate",
     "Tags": [
@@ -87,13 +87,13 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/pearl-eye/StockMate/main/images/icon.png",
-    "Punchline": "评估背包、雇员仓库与陆行鸟包里的材料是否值得继续存储。",
+    "Punchline": "库存整理",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.4.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.4.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.4.0.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.4.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.4.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.4.0.1/latest.zip",
     "DownloadCount": 9,
-    "LastUpdate": 1798089933
+    "LastUpdate": 1798162840
   },
   {
     "Author": "The Combat Reborn Team；国服修复维护：pearleye",
@@ -120,10 +120,10 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/ZBR_Icon.png",
     "Punchline": "黄道武器制作辅助，适配国服黄道文书的理符任务与危命任务。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r2/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r2/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r2/latest.zip",
+    "DownloadLinkInstall": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
     "DownloadCount": 12,
-    "LastUpdate": 1797988711
+    "LastUpdate": 1798162304
   }
 ]
