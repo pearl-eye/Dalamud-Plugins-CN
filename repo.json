@@ -68,7 +68,7 @@
     "Author": "pearleye",
     "Name": "StockMate",
     "InternalName": "StockMate",
-    "AssemblyVersion": "0.5.1.0",
+    "AssemblyVersion": "0.6.0.0",
     "Description": "面向国服的库存整理辅助插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/pearl-eye/StockMate",
@@ -89,11 +89,11 @@
     "IconUrl": "https://raw.githubusercontent.com/pearl-eye/StockMate/main/images/icon.png",
     "Punchline": "库存整理",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.5.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.5.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.5.1.0/latest.zip",
-    "DownloadCount": 19,
-    "LastUpdate": 1798172834
+    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.6.0.0-r1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.6.0.0-r1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.6.0.0-r1/latest.zip",
+    "DownloadCount": 21,
+    "LastUpdate": 1798182385
   },
   {
     "Author": "The Combat Reborn Team；国服修复维护：pearleye",
