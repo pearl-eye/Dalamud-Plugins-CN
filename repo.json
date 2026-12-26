@@ -67,34 +67,6 @@
     "IsTestingExclusive": false
   },
   {
-    "Author": "ChanceRain, NiGuangOwO, QianChangUwU；国服修复维护：pearleye",
-    "Name": "Mortal MJ CN",
-    "InternalName": "MortalMJPlugin",
-    "AssemblyVersion": "1.0.0.74",
-    "Punchline": "Mortal AI 多玛方城战辅助，支持国服。",
-    "Description": "Mortal MJ 国服修复版。",
-    "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/pearl-eye/Mortal-MJ-CN",
-    "Tags": [
-      "mahjong",
-      "mortal",
-      "ai",
-      "国服"
-    ],
-    "DalamudApiLevel": 15,
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/pearl-eye/Mortal-MJ-CN/cn-v1.0.0.74/icon.png",
-    "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.74/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.74/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/Mortal-MJ-CN/releases/download/cn-v1.0.0.74/latest.zip",
-    "DownloadCount": 13,
-    "LastUpdate": 1798081559
-  },
-  {
     "Author": "pearleye",
     "Name": "StockMate",
     "InternalName": "StockMate",
