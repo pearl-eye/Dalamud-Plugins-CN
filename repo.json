@@ -1,5 +1,35 @@
 [
   {
+    "Author": "pearleye",
+    "Name": "AutoRelicWeapon",
+    "InternalName": "AutoRelicWeapon",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "古武助手",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/pearl-eye/AutoRelicWeapon",
+    "Tags": [
+      "Automatic",
+      "Relics",
+      "黄道武器",
+      "国服"
+    ],
+    "CategoryTags": [
+      "Utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "古武助手",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.0-r2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.0-r2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.0-r2/latest.zip",
+    "DownloadCount": 1,
+    "LastUpdate": 1798298245
+  },
+  {
     "Author": "Critical_Impact；汉化维护：pearleye",
     "Name": "Allagan Tools CN",
     "Punchline": "跨角色与雇员查找物品、整理背包、规划制作，并查询物品来源与用途。",
