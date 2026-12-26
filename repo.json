@@ -1,12 +1,11 @@
 [
   {
-    "Author": "pearleye",
+    "Author": "pearl-eye",
     "Name": "AutoRelicWeapon",
     "InternalName": "AutoRelicWeapon",
     "AssemblyVersion": "1.0.0.0",
     "Description": "古武助手",
     "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/pearl-eye/AutoRelicWeapon",
     "Tags": [
       "Automatic",
       "Relics",
@@ -23,11 +22,11 @@
     "LoadPriority": 0,
     "Punchline": "古武助手",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.0-r2/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.0-r2/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.0-r2/latest.zip",
-    "DownloadCount": 1,
-    "LastUpdate": 1798298245
+    "DownloadLinkInstall": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.0-r3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.0-r3/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.0-r3/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798304145
   },
   {
     "Author": "Critical_Impact；汉化维护：pearleye",
@@ -94,7 +93,7 @@
     "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.9.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.9.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.9.0.0/latest.zip",
-    "DownloadCount": 59,
+    "DownloadCount": 62,
     "LastUpdate": 1798301171
   },
   {
