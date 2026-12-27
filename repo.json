@@ -25,7 +25,7 @@
     "DownloadLinkInstall": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.18-r1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.18-r1/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.18-r1/latest.zip",
-    "DownloadCount": 24,
+    "DownloadCount": 25,
     "LastUpdate": 1798384698
   },
   {
@@ -92,7 +92,7 @@
     "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.9.1.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.9.1.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.9.1.0/latest.zip",
-    "DownloadCount": 90,
+    "DownloadCount": 92,
     "LastUpdate": 1798323054
   },
   {
@@ -123,7 +123,7 @@
     "DownloadLinkInstall": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
-    "DownloadCount": 32,
+    "DownloadCount": 34,
     "LastUpdate": 1798162304
   }
 ]
