@@ -74,12 +74,17 @@ def fetch_releases(repository, fetch=download_json, cache=None):
     return releases
 
 
-def get_download_count(repository, asset_patterns, fetch=download_json, cache=None, *, exact=False):
+def get_download_count(repository, asset_patterns, fetch=download_json, cache=None, *, exact=False, history=None):
     """Count matching ZIP assets across published releases, including prereleases."""
     if not isinstance(asset_patterns, (list, tuple, set)) or not asset_patterns or any(
         not isinstance(pattern, str) or not pattern for pattern in asset_patterns
     ):
         raise ValueError(f"{repository}: assetPatterns must be a nonempty array of strings")
+    records = history.setdefault(require_repository(repository).casefold(), {}) if history is not None else None
+
+    def selects(name):
+        return name in asset_patterns if exact else any(fnmatchcase(name, pattern) for pattern in asset_patterns)
+
     total = 0
     matched = False
     seen_assets = set()
@@ -95,10 +100,7 @@ def get_download_count(repository, asset_patterns, fetch=download_json, cache=No
             name = asset.get("name")
             if not isinstance(name, str) or not name.lower().endswith(".zip"):
                 continue
-            selected = name in asset_patterns if exact else any(
-                fnmatchcase(name, pattern) for pattern in asset_patterns
-            )
-            if not selected:
+            if not selects(name):
                 continue
             count = asset.get("download_count")
             if not isinstance(count, int) or isinstance(count, bool) or count < 0:
@@ -113,13 +115,42 @@ def get_download_count(repository, asset_patterns, fetch=download_json, cache=No
                 if asset_id in seen_assets:
                     continue
                 seen_assets.add(asset_id)
+            if records is not None:
+                if asset_id is None or not str(asset_id).isdigit():
+                    raise ValueError(f"{repository}: {name} is missing a numeric asset ID")
+                key = str(asset_id)
+                # Downloads are cumulative for an asset ID. Retain the highest
+                # observed value even after a release is deleted or a ZIP replaced.
+                previous = records.get(key, {"download_count": 0})
+                records[key] = {"name": name, "download_count": max(count, previous["download_count"])}
             total += count
     if not matched:
         raise ValueError(
             f"{repository}: no published ZIP asset matched {sorted(asset_patterns)!r}; "
             "refusing to replace the previous download count with zero"
         )
+    if records is not None:
+        return sum(record["download_count"] for record in records.values() if selects(record["name"]))
     return total
+
+
+def read_download_history(path):
+    if not path.exists():
+        return {}
+    document = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(document, dict) or document.get("schemaVersion") != 1 or not isinstance(document.get("assets"), dict):
+        raise ValueError("Invalid download-history.json schema")
+    assets = document["assets"]
+    for repository, records in assets.items():
+        if repository != require_repository(repository).casefold() or not isinstance(records, dict):
+            raise ValueError("Invalid download-history repository")
+        for asset_id, record in records.items():
+            if not asset_id.isdigit() or not isinstance(record, dict) or set(record) != {"name", "download_count"}:
+                raise ValueError("Invalid download-history asset")
+            name, count = record["name"], record["download_count"]
+            if not isinstance(name, str) or not name.lower().endswith(".zip") or not isinstance(count, int) or isinstance(count, bool) or count < 0:
+                raise ValueError("Invalid download-history asset fields")
+    return assets
 
 
 def release_asset(url, label):
@@ -188,12 +219,12 @@ def download_overrides(source, entries):
     return result
 
 
-def plugin_download_count(item, override, fetch, cache):
+def plugin_download_count(item, override, fetch, cache, history=None):
     if override is not None:
         # Keep frozen totals from a former repository, while still requiring
         # a successful live count from the current repository.
         return override.get("previousDownloads", 0) + get_download_count(
-            override["repository"], override["assetPatterns"], fetch, cache
+            override["repository"], override["assetPatterns"], fetch, cache, history=history
         )
     repositories = {}
     for field in ("DownloadLinkInstall", "DownloadLinkUpdate", "DownloadLinkTesting"):
@@ -205,7 +236,7 @@ def plugin_download_count(item, override, fetch, cache):
             repositories[key] = (repository, set())
         repositories[key][1].add(asset)
     return sum(
-        get_download_count(repository, assets, fetch, cache, exact=True)
+        get_download_count(repository, assets, fetch, cache, exact=True, history=history)
         for repository, assets in repositories.values()
     )
 
@@ -249,7 +280,7 @@ def version_key(version):
     return parts + (0,) * (4 - len(parts))
 
 
-def collect_index(sources, fetch=download_json, warn=emit_warning):
+def collect_index(sources, fetch=download_json, warn=emit_warning, history=None):
     if not isinstance(sources, list):
         raise ValueError("sources.json must contain an array")
     collected = {}
@@ -305,23 +336,12 @@ def collect_index(sources, fetch=download_json, warn=emit_warning):
             key = internal.casefold()
             if key in collected:
                 raise ValueError(f"Duplicate InternalName: {internal}; keep one source per plugin")
-            item["DownloadCount"] = plugin_download_count(item, overrides.get(key), fetch, release_cache)
+            item["DownloadCount"] = plugin_download_count(item, overrides.get(key), fetch, release_cache, history)
             collected[key] = item
     return [collected[key] for key in sorted(collected)]
 
 
-def update(sources_path, output_path, fetch=download_json, check=False, warn=emit_warning):
-    sources = json.loads(Path(sources_path).read_text(encoding="utf-8-sig"))
-    index = collect_index(sources, fetch, warn=warn)
-    rendered = json.dumps(index, ensure_ascii=False, indent=2) + "\n"
-    output = Path(output_path)
-    current = output.read_text(encoding="utf-8") if output.exists() else None
-    if current == rendered:
-        print(f"Index already current: {len(index)} plugin(s)")
-        return 0
-    if check:
-        print("Index needs updating", file=sys.stderr)
-        return 1
+def replace_text(output, rendered):
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = None
     try:
@@ -332,7 +352,31 @@ def update(sources_path, output_path, fetch=download_json, check=False, warn=emi
     finally:
         if temporary is not None and temporary.exists():
             temporary.unlink()
-    print(f"Updated {output}: {len(index)} plugin(s)")
+
+
+def update(sources_path, output_path, fetch=download_json, check=False, warn=emit_warning, history_path=None):
+    sources = json.loads(Path(sources_path).read_text(encoding="utf-8-sig"))
+    history_path = Path(history_path) if history_path is not None else None
+    history = read_download_history(history_path) if history_path is not None else None
+    index = collect_index(sources, fetch, warn=warn, history=history)
+    outputs = {Path(output_path): json.dumps(index, ensure_ascii=False, indent=2) + "\n"}
+    if history_path is not None:
+        counts = {item["InternalName"]: item["DownloadCount"] for item in index}
+        outputs[history_path] = json.dumps(
+            {"schemaVersion": 1, "assets": history, "counts": counts},
+            ensure_ascii=False, indent=2, sort_keys=True,
+        ) + "\n"
+    changed = {path: contents for path, contents in outputs.items()
+               if not path.exists() or path.read_text(encoding="utf-8") != contents}
+    if not changed:
+        print(f"Index already current: {len(index)} plugin(s)")
+        return 0
+    if check:
+        print("Index or download history needs updating", file=sys.stderr)
+        return 1
+    for output, contents in changed.items():
+        replace_text(output, contents)
+    print(f"Updated {output_path}: {len(index)} plugin(s)")
     for item in index:
         print(f"  {item['Name']} {item['AssemblyVersion']} (API {item['DalamudApiLevel']})")
     return 0
@@ -342,10 +386,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", type=Path, default=ROOT / "sources.json")
     parser.add_argument("--output", type=Path, default=ROOT / "repo.json")
-    parser.add_argument("--check", action="store_true", help="Report stale index without modifying it")
+    parser.add_argument("--history", type=Path, help="Persistent per-asset download history (defaults beside output)")
+    parser.add_argument("--check", action="store_true", help="Report stale index/history without modifying it")
     args = parser.parse_args()
     try:
-        return update(args.sources, args.output, check=args.check)
+        return update(args.sources, args.output, check=args.check, history_path=args.history or args.output.with_name("download-history.json"))
     except Exception as error:
         print(f"Index update failed; existing index was preserved: {error}", file=sys.stderr)
         return 1

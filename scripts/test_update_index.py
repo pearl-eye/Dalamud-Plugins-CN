@@ -166,6 +166,81 @@ class IndexTests(unittest.TestCase):
         self.assertNotIn("previousDownloads", item)
         self.assertEqual(rule["previousDownloads"], 73)
 
+    def test_download_history_preserves_deleted_zip_counts_without_double_counting(self):
+        registry = source("First")
+        registry["downloadStats"] = {
+            "repository": "pearl-eye/First", "assetPatterns": ["latest.zip"],
+            "previousDownloads": 107,
+        }
+        manifest = plugin("First", "First")
+        url = release_url("pearl-eye/First")
+        feeds = {
+            registry["manifestUrl"]: [manifest],
+            url: [release([asset(count=9), asset("repo.json", 500, 3)]),
+                  release([asset(count=20, identifier=4)], draft=True)],
+        }
+        with tempfile.TemporaryDirectory() as folder:
+            source_path, output, history = [Path(folder) / name for name in
+                                            ("sources.json", "repo.json", "download-history.json")]
+            source_path.write_text(json.dumps([registry]), encoding="utf-8")
+
+            def sync(expected):
+                self.assertEqual(update(source_path, output, feeds.__getitem__,
+                                        history_path=history), 0)
+                self.assertEqual(json.loads(output.read_text())[0]["DownloadCount"], expected)
+                self.assertEqual(json.loads(history.read_text())["counts"]["First"], expected)
+
+            sync(116)
+            # The same old asset appears on two releases/pages; it must be counted once.
+            feeds[url] = [release([asset(count=12), asset(count=3, identifier=2)]),
+                          release([asset(count=12), asset("icon.png", 700, 5)])]
+            sync(122)
+            # The cleanup deletes asset 1, but its last observed count is durable.
+            feeds[url] = [release([asset(count=5, identifier=2)])]
+            sync(124)
+            # Even a repeated run or temporarily lower count must not double count or reset.
+            feeds[url] = [release([asset(count=4, identifier=2)])]
+            sync(124)
+            data = json.loads(history.read_text())
+            self.assertEqual(data["assets"]["pearl-eye/first"], {
+                "1": {"name": "latest.zip", "download_count": 12},
+                "2": {"name": "latest.zip", "download_count": 5},
+            })
+            self.assertEqual(update(source_path, output, feeds.__getitem__, check=True,
+                                    history_path=history), 0)
+            before = (output.read_bytes(), history.read_bytes())
+            feeds[url] = []
+            with self.assertRaisesRegex(ValueError, "no published ZIP asset"):
+                update(source_path, output, feeds.__getitem__, history_path=history)
+            self.assertEqual((output.read_bytes(), history.read_bytes()), before)
+
+    def test_download_history_separates_matching_zip_patterns_across_plugins(self):
+        first, second = plugin("First", "Packages"), plugin("Second", "Packages")
+        first["DownloadLinkInstall"] = first["DownloadLinkInstall"].replace("latest.zip", "First.zip")
+        second["DownloadLinkInstall"] = second["DownloadLinkInstall"].replace("latest.zip", "Second.zip")
+        registry = source("Collection")
+        url = release_url("pearl-eye/Packages")
+        feeds = {registry["manifestUrl"]: [first, second],
+                 url: [release([asset("First.zip", 10), asset("Second.zip", 20, 2)])]}
+        history = {}
+        self.assertEqual([x["DownloadCount"] for x in collect_index([registry], feeds.__getitem__, history=history)], [10, 20])
+        feeds[url] = [release([asset("First.zip", 3, 3), asset("Second.zip", 5, 4)])]
+        self.assertEqual([x["DownloadCount"] for x in collect_index([registry], feeds.__getitem__, history=history)], [13, 25])
+
+    def test_invalid_download_history_fails_without_replacing_index(self):
+        registry = source("First")
+        with tempfile.TemporaryDirectory() as folder:
+            source_path, output, history = [Path(folder) / name for name in
+                                            ("sources.json", "repo.json", "download-history.json")]
+            source_path.write_text(json.dumps([registry]))
+            output.write_text("previous index")
+            history.write_text(json.dumps({"schemaVersion": 1, "assets": {
+                "pearl-eye/first": {"1": {"name": "latest.zip", "download_count": -1}}
+            }}))
+            with self.assertRaisesRegex(ValueError, "Invalid download-history asset fields"):
+                update(source_path, output, lambda _: self.fail("No network fetch expected"), history_path=history)
+            self.assertEqual(output.read_text(), "previous index")
+
     def test_previous_downloads_defaults_to_zero_and_accepts_explicit_zero(self):
         for extra in ({}, {"previousDownloads": 0}):
             with self.subTest(extra=extra):

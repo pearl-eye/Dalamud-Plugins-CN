@@ -44,11 +44,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update_index.py
 
-      - name: Commit the index only when it changed
+      - name: Commit the index and download history only when changed
         shell: bash
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain -- repo.json)" ]; then
+          if [ -z "$(git status --porcelain -- repo.json download-history.json)" ]; then
             echo 'Plugin index already current.'
             exit 0
           fi
@@ -63,7 +63,7 @@ jobs:
 
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- repo.json
+          git add -- repo.json download-history.json
           git commit -m 'chore: sync plugin index and download counts'
           # A concurrent remote change makes this ordinary push fail safely.
           git push origin HEAD:main
