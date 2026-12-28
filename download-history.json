@@ -1,0 +1,75 @@
+{
+  "assets": {
+    "pearl-eye/autorelicweapon": {
+      "957100891": {
+        "download_count": 8,
+        "name": "latest.zip"
+      }
+    },
+    "pearl-eye/inventorytools": {
+      "753933761": {
+        "download_count": 1,
+        "name": "latest.zip"
+      },
+      "753934093": {
+        "download_count": 1,
+        "name": "latest.zip"
+      },
+      "753934328": {
+        "download_count": 2,
+        "name": "latest.zip"
+      },
+      "754476598": {
+        "download_count": 9,
+        "name": "latest.zip"
+      },
+      "921191606": {
+        "download_count": 13,
+        "name": "latest.zip"
+      }
+    },
+    "pearl-eye/stockmate": {
+      "956994801": {
+        "download_count": 7,
+        "name": "latest.zip"
+      }
+    },
+    "pearl-eye/zodiacbuddyreborn": {
+      "921122579": {
+        "download_count": 1,
+        "name": "latest.zip"
+      },
+      "921190822": {
+        "download_count": 1,
+        "name": "latest.zip"
+      },
+      "921331815": {
+        "download_count": 2,
+        "name": "latest.zip"
+      },
+      "921339858": {
+        "download_count": 3,
+        "name": "latest.zip"
+      },
+      "922349422": {
+        "download_count": 1,
+        "name": "latest.zip"
+      },
+      "924994321": {
+        "download_count": 4,
+        "name": "latest.zip"
+      },
+      "937852656": {
+        "download_count": 25,
+        "name": "latest.zip"
+      }
+    }
+  },
+  "counts": {
+    "AutoRelicWeapon": 35,
+    "InventoryTools": 38,
+    "StockMate": 114,
+    "ZodiacBuddyReborn": 37
+  },
+  "schemaVersion": 1
+}
