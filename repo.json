@@ -3,7 +3,7 @@
     "Author": "pearl-eye",
     "Name": "AutoRelicWeapon",
     "InternalName": "AutoRelicWeapon",
-    "AssemblyVersion": "1.0.0.20",
+    "AssemblyVersion": "1.0.0.21",
     "Description": "古武助手",
     "ApplicableVersion": "any",
     "Tags": [
@@ -23,11 +23,11 @@
     "IconUrl": "https://github.com/pearl-eye/AutoRelicWeapon/releases/latest/download/icon.png",
     "Punchline": "古武助手",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.20-r1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.20-r1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.20-r1/latest.zip",
-    "DownloadCount": 38,
-    "LastUpdate": 1798445102
+    "DownloadLinkInstall": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.21-r1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.21-r1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.21-r1/latest.zip",
+    "DownloadCount": 54,
+    "LastUpdate": 1798472429
   },
   {
     "Author": "Critical_Impact；汉化维护：pearleye",
@@ -93,7 +93,7 @@
     "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.3.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.3.0/latest.zip",
-    "DownloadCount": 118,
+    "DownloadCount": 140,
     "LastUpdate": 1798455589
   },
   {
@@ -124,7 +124,7 @@
     "DownloadLinkInstall": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
-    "DownloadCount": 37,
+    "DownloadCount": 39,
     "LastUpdate": 1798162304
   }
 ]
