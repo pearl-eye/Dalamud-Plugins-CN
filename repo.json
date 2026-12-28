@@ -25,7 +25,7 @@
     "DownloadLinkInstall": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.18-r1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.18-r1/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.18-r1/latest.zip",
-    "DownloadCount": 26,
+    "DownloadCount": 27,
     "LastUpdate": 1798384698
   },
   {
@@ -61,7 +61,7 @@
     "DownloadLinkUpdate": "https://github.com/pearl-eye/InventoryTools/releases/download/cn-v1.15.1.1-r2/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/InventoryTools/releases/download/cn-v1.15.1.1-r2/latest.zip",
     "LastUpdate": 1797938092,
-    "DownloadCount": 37,
+    "DownloadCount": 38,
     "IsHide": false,
     "IsTestingExclusive": false
   },
@@ -69,7 +69,7 @@
     "Author": "pearl-eye",
     "Name": "StockMate",
     "InternalName": "StockMate",
-    "AssemblyVersion": "0.10.0.0",
+    "AssemblyVersion": "0.10.1.0",
     "Description": "面向国服的库存整理辅助插件。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -89,11 +89,11 @@
     "IconUrl": "https://raw.githubusercontent.com/pearl-eye/StockMate/main/images/icon.png",
     "Punchline": "库存整理",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.0.0/latest.zip",
-    "DownloadCount": 94,
-    "LastUpdate": 1798428084
+    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.1.0/latest.zip",
+    "DownloadCount": 104,
+    "LastUpdate": 1798438302
   },
   {
     "Author": "The Combat Reborn Team；国服修复维护：pearleye",
@@ -123,7 +123,7 @@
     "DownloadLinkInstall": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/ZodiacBuddyReborn/releases/download/cn-v7.5.6.2-r3/latest.zip",
-    "DownloadCount": 36,
+    "DownloadCount": 37,
     "LastUpdate": 1798162304
   }
 ]
