@@ -26,7 +26,7 @@
     "DownloadLinkInstall": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.19-r2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.19-r2/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.19-r2/latest.zip",
-    "DownloadCount": 27,
+    "DownloadCount": 2,
     "LastUpdate": 1798442087
   },
   {
@@ -70,7 +70,7 @@
     "Author": "pearl-eye",
     "Name": "StockMate",
     "InternalName": "StockMate",
-    "AssemblyVersion": "0.10.1.0",
+    "AssemblyVersion": "0.10.2.0",
     "Description": "面向国服的库存整理辅助插件。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -90,11 +90,11 @@
     "IconUrl": "https://raw.githubusercontent.com/pearl-eye/StockMate/main/images/icon.png",
     "Punchline": "库存整理",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.1.0/latest.zip",
-    "DownloadCount": 107,
-    "LastUpdate": 1798438302
+    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.2.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.10.2.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798443782
   },
   {
     "Author": "The Combat Reborn Team；国服修复维护：pearleye",
