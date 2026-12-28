@@ -2,7 +2,7 @@
   "assets": {
     "pearl-eye/autorelicweapon": {
       "957100891": {
-        "download_count": 8,
+        "download_count": 11,
         "name": "latest.zip"
       }
     },
@@ -30,7 +30,11 @@
     },
     "pearl-eye/stockmate": {
       "956994801": {
-        "download_count": 7,
+        "download_count": 11,
+        "name": "latest.zip"
+      },
+      "957921356": {
+        "download_count": 0,
         "name": "latest.zip"
       }
     },
@@ -66,9 +70,9 @@
     }
   },
   "counts": {
-    "AutoRelicWeapon": 35,
+    "AutoRelicWeapon": 38,
     "InventoryTools": 38,
-    "StockMate": 114,
+    "StockMate": 118,
     "ZodiacBuddyReborn": 37
   },
   "schemaVersion": 1
