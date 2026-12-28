@@ -15,12 +15,26 @@
   {
     "name": "AutoRelicWeapon",
     "repository": "pearl-eye/AutoRelicWeapon",
-    "manifestUrl": "https://github.com/pearl-eye/AutoRelicWeapon/releases/latest/download/repo.json"
+    "manifestUrl": "https://github.com/pearl-eye/AutoRelicWeapon/releases/latest/download/repo.json",
+    "downloadStats": {
+      "repository": "pearl-eye/AutoRelicWeapon",
+      "assetPatterns": [
+        "latest.zip"
+      ],
+      "previousDownloads": 27
+    }
   },
   {
     "name": "StockMate",
     "repository": "pearl-eye/StockMate",
-    "manifestUrl": "https://github.com/pearl-eye/StockMate/releases/latest/download/repo.json"
+    "manifestUrl": "https://github.com/pearl-eye/StockMate/releases/latest/download/repo.json",
+    "downloadStats": {
+      "repository": "pearl-eye/StockMate",
+      "assetPatterns": [
+        "latest.zip"
+      ],
+      "previousDownloads": 107
+    }
   },
   {
     "name": "ZodiacBuddy Reborn CN",
