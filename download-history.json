@@ -10,7 +10,7 @@
         "name": "latest.zip"
       },
       "963097005": {
-        "download_count": 0,
+        "download_count": 42,
         "name": "latest.zip"
       }
     },
@@ -42,11 +42,15 @@
         "name": "latest.zip"
       },
       "957921356": {
-        "download_count": 58,
+        "download_count": 59,
         "name": "latest.zip"
       },
       "962981621": {
-        "download_count": 2,
+        "download_count": 31,
+        "name": "latest.zip"
+      },
+      "964216797": {
+        "download_count": 0,
         "name": "latest.zip"
       }
     },
@@ -82,9 +86,9 @@
     }
   },
   "counts": {
-    "AutoRelicWeapon": 100,
+    "AutoRelicWeapon": 142,
     "InventoryTools": 38,
-    "StockMate": 178,
+    "StockMate": 208,
     "ZodiacBuddyReborn": 42
   },
   "schemaVersion": 1

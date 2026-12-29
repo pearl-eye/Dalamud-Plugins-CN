@@ -26,7 +26,7 @@
     "DownloadLinkInstall": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.22-r1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.22-r1/latest.zip",
     "DownloadLinkTesting": "https://github.com/pearl-eye/AutoRelicWeapon/releases/download/cn-v1.0.0.22-r1/latest.zip",
-    "DownloadCount": 100,
+    "DownloadCount": 142,
     "LastUpdate": 1798522976
   },
   {
@@ -70,7 +70,7 @@
     "Author": "pearl-eye",
     "Name": "StockMate",
     "InternalName": "StockMate",
-    "AssemblyVersion": "0.11.0.0",
+    "AssemblyVersion": "0.12.0.0",
     "Description": "查看背包、陆行鸟鞍囊和雇员库存。可按规则分仓、合并同类物品，或从雇员仓库提取制作材料。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -90,11 +90,11 @@
     "IconUrl": "https://raw.githubusercontent.com/pearl-eye/StockMate/main/images/icon.png",
     "Punchline": "查看库存、整理雇员仓库、按配方备料",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.11.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.11.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.11.0.0/latest.zip",
-    "DownloadCount": 178,
-    "LastUpdate": 1798521362
+    "DownloadLinkInstall": "https://github.com/pearl-eye/StockMate/releases/download/v0.12.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/pearl-eye/StockMate/releases/download/v0.12.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/pearl-eye/StockMate/releases/download/v0.12.0.0/latest.zip",
+    "DownloadCount": 208,
+    "LastUpdate": 1798537763
   },
   {
     "Author": "The Combat Reborn Team；国服修复维护：pearleye",
