@@ -22,7 +22,7 @@
         "name": "latest.zip"
       },
       "970477322": {
-        "download_count": 32,
+        "download_count": 38,
         "name": "latest.zip"
       },
       "971027786": {
@@ -74,7 +74,7 @@
         "name": "latest.zip"
       },
       "970030291": {
-        "download_count": 38,
+        "download_count": 40,
         "name": "latest.zip"
       }
     },
@@ -110,9 +110,9 @@
     }
   },
   "counts": {
-    "AutoRelicWeapon": 318,
+    "AutoRelicWeapon": 324,
     "InventoryTools": 41,
-    "StockMate": 387,
+    "StockMate": 389,
     "ZodiacBuddyReborn": 47
   },
   "schemaVersion": 1
