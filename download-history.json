@@ -30,7 +30,7 @@
         "name": "latest.zip"
       },
       "972682970": {
-        "download_count": 76,
+        "download_count": 131,
         "name": "latest.zip"
       }
     },
@@ -78,7 +78,7 @@
         "name": "latest.zip"
       },
       "970030291": {
-        "download_count": 105,
+        "download_count": 126,
         "name": "latest.zip"
       }
     },
@@ -108,16 +108,16 @@
         "name": "latest.zip"
       },
       "937852656": {
-        "download_count": 38,
+        "download_count": 40,
         "name": "latest.zip"
       }
     }
   },
   "counts": {
-    "AutoRelicWeapon": 485,
+    "AutoRelicWeapon": 540,
     "InventoryTools": 46,
-    "StockMate": 454,
-    "ZodiacBuddyReborn": 50
+    "StockMate": 475,
+    "ZodiacBuddyReborn": 52
   },
   "schemaVersion": 1
 }
