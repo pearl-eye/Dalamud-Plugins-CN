@@ -50,7 +50,7 @@
         "name": "latest.zip"
       },
       "987970316": {
-        "download_count": 11,
+        "download_count": 18,
         "name": "latest.zip"
       }
     },
@@ -104,6 +104,10 @@
       "988059545": {
         "download_count": 0,
         "name": "latest.zip"
+      },
+      "988077328": {
+        "download_count": 0,
+        "name": "latest.zip"
       }
     },
     "pearl-eye/zodiacbuddyreborn": {
@@ -138,7 +142,7 @@
     }
   },
   "counts": {
-    "AutoRelicWeapon": 926,
+    "AutoRelicWeapon": 933,
     "InventoryTools": 47,
     "StockMate": 516,
     "ZodiacBuddyReborn": 57
